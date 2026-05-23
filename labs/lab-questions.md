@@ -1,4 +1,30 @@
-# Networking Basics Lab Questions
+# Networking Basics Labs
+
+This folder now includes two lab styles:
+
+- `network-quest/` - a simple interactive browser game for learning networking through missions.
+- This question sheet - a written companion for students who want to document what they learned.
+
+## Play Network Quest
+
+Open this file in a browser:
+
+```text
+network-quest/index.html
+```
+
+The game teaches:
+
+- DNS basics
+- TCP vs UDP
+- Common ports
+- Private IP ranges
+- ARP
+- HTTP status codes
+- Subnetting
+- Firewall thinking
+- Wireshark filters
+- Basic threat hunting decisions
 
 Use these questions after running the examples or practicing in a safe lab network.
 
@@ -37,4 +63,3 @@ Use these questions after running the examples or practicing in a safe lab netwo
 2. Which services should be internal only?
 3. Which admin ports should be restricted?
 4. How can segmentation reduce attack impact?
-

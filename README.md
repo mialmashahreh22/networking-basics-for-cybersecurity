@@ -27,6 +27,7 @@
 | Routing and NAT | Gateways, routers, address translation | Understand traffic flow |
 | Firewalls | Filtering rules and network control | Design and review security boundaries |
 | Packet analysis | Wireshark, tcpdump, netstat, ss | Investigate traffic and incidents |
+| Interactive lab | Network Quest browser game | Practice networking concepts through missions |
 
 ---
 
@@ -712,6 +713,36 @@ curl -I https://example.com
 
 These labs use defensive and educational commands only.
 
+### Playable Lab - Network Quest
+
+`Network Quest` is a simple browser game included in this repository. Players answer networking and cybersecurity missions, unlock skill badges, and learn ports, protocols, DNS, subnetting, firewalls, and packet-analysis basics.
+
+![Network Quest preview](labs/network-quest/network-quest-preview.png)
+
+#### Run Locally
+
+```bash
+git clone https://github.com/mialmashahreh22/networking-basics-for-cybersecurity.git
+cd networking-basics-for-cybersecurity
+python -m http.server 8000
+```
+
+Then open:
+
+```text
+http://localhost:8000/labs/network-quest/
+```
+
+#### Install Like an App
+
+In Chrome, Edge, or another modern browser:
+
+1. Open `http://localhost:8000/labs/network-quest/` or the GitHub Pages link if enabled.
+2. Use the browser menu.
+3. Choose install app or add to desktop when available.
+
+The game also includes a web app manifest and service worker for a simple installable/offline-friendly experience.
+
 ### Lab 1 - Identify Your Network Settings
 
 Windows:
@@ -843,7 +874,16 @@ networking-basics-for-cybersecurity/
 |   |-- windows-network-commands.ps1
 |   `-- linux-network-commands.sh
 `-- labs/
-    `-- lab-questions.md
+    |-- lab-questions.md
+    `-- network-quest/
+        |-- README.md
+        |-- index.html
+        |-- styles.css
+        |-- app.js
+        |-- manifest.webmanifest
+        |-- service-worker.js
+        `-- assets/
+            `-- network-quest-icon.svg
 ```
 
 ---
@@ -869,4 +909,3 @@ This guide gives cybersecurity students a practical starting point for network a
 | Cloudflare Learning Center | DNS and internet fundamentals |
 | Cisco networking documentation | Core networking concepts |
 | MITRE ATT&CK | Network-based attack behavior concepts |
-

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title>Network Quest - Cybersecurity Lab Game</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/network-quest-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero" aria-labelledby="game-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Interactive Cybersecurity Lab</p>
+        <h1 id="game-title">Network Quest</h1>
+        <p class="lede">Route packets, identify ports, inspect clues, and defend a tiny network while learning the basics of cybersecurity networking.</p>
+      </div>
+
+      <div class="network-art" aria-hidden="true">
+        <svg viewBox="0 0 560 260" role="img">
+          <defs>
+            <linearGradient id="lineGradient" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="55%" stop-color="#22c55e"/>
+              <stop offset="100%" stop-color="#f59e0b"/>
+            </linearGradient>
+          </defs>
+          <path class="link link-one" d="M95 136 C180 42 278 48 342 118" />
+          <path class="link link-two" d="M95 136 C184 216 304 220 436 154" />
+          <path class="link link-three" d="M342 118 C380 80 424 82 476 58" />
+          <path class="link link-four" d="M342 118 C388 136 412 148 436 154" />
+          <g class="node node-client">
+            <circle cx="95" cy="136" r="37"/>
+            <text x="95" y="143">PC</text>
+          </g>
+          <g class="node node-router">
+            <circle cx="342" cy="118" r="42"/>
+            <text x="342" y="125">RTR</text>
+          </g>
+          <g class="node node-web">
+            <circle cx="476" cy="58" r="35"/>
+            <text x="476" y="65">WEB</text>
+          </g>
+          <g class="node node-dns">
+            <circle cx="436" cy="154" r="36"/>
+            <text x="436" y="161">DNS</text>
+          </g>
+          <circle class="packet" cx="95" cy="136" r="8"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="hud" aria-label="Game status">
+      <div>
+        <span class="label">Score</span>
+        <strong id="score">0</strong>
+      </div>
+      <div>
+        <span class="label">Lives</span>
+        <strong id="lives">3</strong>
+      </div>
+      <div>
+        <span class="label">Mission</span>
+        <strong><span id="mission-number">1</span>/<span id="mission-total">12</span></strong>
+      </div>
+      <div>
+        <span class="label">Rank</span>
+        <strong id="rank">Trainee</strong>
+      </div>
+    </section>
+
+    <section class="game-grid">
+      <article class="mission-panel" aria-labelledby="mission-title">
+        <div class="mission-topline">
+          <span id="mission-type" class="pill">Protocol</span>
+          <span id="mission-difficulty" class="difficulty">Beginner</span>
+        </div>
+
+        <h2 id="mission-title">Loading mission...</h2>
+        <p id="mission-brief" class="brief"></p>
+
+        <div id="clue-box" class="clue-box" aria-label="Mission clues"></div>
+
+        <div id="choices" class="choices" aria-label="Answer choices"></div>
+
+        <div class="actions">
+          <button id="hint-button" class="ghost-button" type="button">Show Hint</button>
+          <button id="next-button" class="primary-button" type="button" disabled>Next Mission</button>
+        </div>
+
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+      </article>
+
+      <aside class="intel-panel" aria-label="Learning notes">
+        <h2>Network Intel</h2>
+        <dl>
+          <div>
+            <dt>TCP</dt>
+            <dd>Reliable, connection-based traffic such as HTTPS, SSH, and RDP.</dd>
+          </div>
+          <div>
+            <dt>UDP</dt>
+            <dd>Fast connectionless traffic such as DNS, DHCP, and NTP.</dd>
+          </div>
+          <div>
+            <dt>DNS</dt>
+            <dd>Turns domain names into IP addresses. Very important in phishing and malware investigations.</dd>
+          </div>
+          <div>
+            <dt>Firewall</dt>
+            <dd>Allows or blocks traffic based on source, destination, protocol, and port.</dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="progress-band" aria-labelledby="progress-title">
+      <h2 id="progress-title">Skills Unlocked</h2>
+      <div id="badges" class="badges"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
